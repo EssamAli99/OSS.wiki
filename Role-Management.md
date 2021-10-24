@@ -8,4 +8,4 @@ I tried to use Microsoft Identity Framework to generate general flexible role ma
 
 the next diagram describes the idea
 
-  
+  ![Permission Settings](https://github.com/EssamAli99/OSS/blob/master/OSS.Web/permission%20settings.png)
